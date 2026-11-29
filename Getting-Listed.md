@@ -5,8 +5,7 @@ Two ways, both free.
 ## On weatherfur.org
 
 Send us your event's name, its dates, the venue, your website, your logo, and
-roughly how many people come, through the
-[contact form](https://forms.gle/LMTQHvd5frtd7QJH6). We add it; there is
+roughly how many people come, on our [Discord](https://discord.gg/v3QyV8sGsu). We add it; there is
 nothing to install. Your page shows the crystal ball at once, and the forecast
 opens 14 days before your first day. Tell us who your furcasters are and we
 give them the desk.

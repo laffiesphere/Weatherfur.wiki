@@ -4,6 +4,8 @@ Weatherfur is weather for furry conventions and events, in suit or out. It
 turns the forecast into one score from 0 to 10, the **Fursuiting Index**, for
 whatever you wear. The public site is [weatherfur.org](https://weatherfur.org).
 
+Questions, ideas, feedback? Come to our **[Discord](https://discord.gg/v3QyV8sGsu)**.
+
 ## For visitors
 
 - [[Using Weatherfur|Using-Weatherfur]]: the event page, the suit choice, the crystal ball and the climate page

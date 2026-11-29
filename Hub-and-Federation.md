@@ -8,8 +8,7 @@ that also lists the events of other instances. weatherfur.org is the hub.
 1. In your admin, *Area and models*, tick **Show us in the Weatherfur hub**.
    Your instance then publishes its upcoming events at `/api/v1/manifest`
    (never samples, never events it lists from others).
-2. Tell us your instance's address through the
-   [contact form](https://forms.gle/LMTQHvd5frtd7QJH6).
+2. Tell us your instance's address on our [Discord](https://discord.gg/v3QyV8sGsu).
 3. The hub's admin adds it. Nobody can list themselves.
 
 The hub **only reads** your public manifest and never writes to your
